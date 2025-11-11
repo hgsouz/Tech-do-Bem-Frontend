@@ -20,8 +20,8 @@ Neste sistema, foram utilizadas as seguintes tecnologias:
 ### Projeto
 
 <div>
-    <img src="./frontend/assets/website/Login-desktop.png" alt="Página de login da aplicação para desktop">
-    <img src="./frontend/assets/website/pagina-inicial-desktop.png" alt="Página inicial da aplicação para desktop">
+    <img src="./assets/website/Login-desktop.png" alt="Página de login da aplicação para desktop">
+    <img src="./assets/website/pagina-inicial-desktop.png" alt="Página inicial da aplicação para desktop">
 </div>
 
 ## Estrutura de pastas
